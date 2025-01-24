@@ -1,0 +1,1 @@
+Si vous rencontrez des problèmes, avez des questions ou souhaitez suggérer des améliorations, utilisez la section Issues du dépôt concerné. Vous pouvez créer une nouvelle issue pour signaler un bug, poser une question ou proposer une nouvelle fonctionnalité. N'oubliez pas de vérifier les issues existantes avant d'en créer une nouvelle pour éviter les doublons.
