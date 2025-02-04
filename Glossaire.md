@@ -1,10 +1,10 @@
 ## Bash
 ## Branche
-Copie du code source sur lequel on peut travailler sans avoir à modifier le code source. Cela permet de développer les codes sans toucher la version principale.
+Version parallèle du code qui permet de travailler sur des modifications ou des nouvelles fonctionnalités de manière isolée, sans affecter la branche principale.
 ## Commit
 Enregistrement des modifications sur le local. Il est effectué avant le push.
 ## Fork
-Copie personnelle d'un répôt GitHub appartenant à un autre utilisateur.
+Fonctionnalité sur GitHub qui permet de créer une copie personnelle d'un dépôt (répository) appartenant à un autre utilisateur. Il n'est pas possible de forker une branche en particulier. Le fork se fait au niveau du dépot entier et non sur une branche spécifique. Le fork n'est pas possible dans le cas d'un dépôt privé. 
 ## Main
 ## Merge
 ## Pull
@@ -12,3 +12,5 @@ Récupération des modifications depuis un dépôt distant pour les fusionner av
 ## Push
 Envoie des modifications du local vers un dépôt distant.
 ## Staging area
+## Terminal
+Le terminal dans RStudio permet d'intéragir directement avec le système d'exploitation via des commandes shell (lignes de commandes)
