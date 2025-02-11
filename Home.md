@@ -6,3 +6,5 @@ Ce Wiki vise à fournir des outils pour aider à la prise en main des outils en 
 
 - [Utiliser Git](use-git-fr)
 - [Poser des questions](questions-fr)
+- [Trouver de l'aide](Trouver-de-l'aide)
+
